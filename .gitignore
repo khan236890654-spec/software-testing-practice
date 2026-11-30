@@ -1,0 +1,24 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# ===== 虚拟环境（体积大，别人自己装）=====
+.venv/
+venv/
+
+# ===== 测试产物（每次跑都会变，不提交）=====
+.pytest_cache/
+allure-results/
+allure-report/
+
+# ===== 第三方工具（100MB+，绝对不传）=====
+tools/
+
+# ===== 编辑器 =====
+.idea/
+.vscode/
+
+# ===== 系统文件 =====
+Thumbs.db
+.DS_Store

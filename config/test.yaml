@@ -1,0 +1,5 @@
+# 测试环境配置
+# 真实项目里这里的 base_url 会和 dev 不同（比如 https://test.company.com/api）
+base_url: "https://petstore.swagger.io/v2"
+timeout: 5
+retries: 1

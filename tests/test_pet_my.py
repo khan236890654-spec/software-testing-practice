@@ -1,8 +1,8 @@
 import requests
 
-BASE = "https://petstore.swagger.io/v2"
+from api.pet_api import get_pet
 
 
 def test_pet_myself():
-    r =requests.get(f"{BASE}/pet/999999999999", timeout=10)
+    r = get_pet(999999999999)
     assert r.status_code == 404

@@ -1,5 +1,7 @@
 # 软件测试练习项目
 
+![tests](https://github.com/khan236890654-spec/software-testing-practice/actions/workflows/tests.yml/badge.svg)
+
 基于 pytest 的测试练习项目，覆盖密码强度校验、用户名校验和 PetStore 宠物接口，使用 YAML 数据驱动和 Allure 生成可视化报告。
 
 ## 项目简介

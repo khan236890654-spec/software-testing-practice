@@ -7,10 +7,42 @@
     .venv\\Scripts\\python.exe src\\auth_server.py
 """
 
+import socket
+import threading
+from http.server import HTTPServer
+
 import pytest
 import requests
 
 BASE = "http://127.0.0.1:8000"
+
+
+def _port_in_use(port):
+    """端口已被占用（说明服务已经在跑，比如你手动启动的）。"""
+    with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as s:
+        s.settimeout(0.3)
+        return s.connect_ex(("127.0.0.1", port)) == 0
+
+
+@pytest.fixture(scope="session", autouse=True)
+def auth_server():
+    """自动启动被测服务。
+
+    - 本地没手动启动时：由这个 fixture 拉起
+    - 本地已手动启动时：检测到端口占用，直接复用
+    - CI 环境：自动拉起，所以云端也能跑通
+    """
+    if _port_in_use(8000):
+        yield
+        return
+
+    from src.auth_server import PORT, Handler
+
+    server = HTTPServer(("127.0.0.1", PORT), Handler)
+    thread = threading.Thread(target=server.serve_forever, daemon=True)
+    thread.start()
+    yield
+    server.shutdown()
 
 
 # ============================================================

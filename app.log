@@ -1,0 +1,300 @@
+2026-12-04 08:00:20.000 INFO  [http-nio-8080-exec-3] c.e.demo.OrderController - 创建订单 orderId=5003 amount=199
+2026-12-04 08:00:50.000 INFO  [http-nio-8080-exec-1] c.e.demo.PayService - 支付回调成功 orderId=5005
+2026-12-04 08:01:36.000 WARN  [http-nio-8080-exec-4] c.e.demo.OrderService - 库存不足 orderId=5005 skuId=103
+2026-12-04 08:02:41.000 INFO  [http-nio-8080-exec-5] c.e.demo.PayService - 支付回调成功 orderId=5002
+2026-12-04 08:03:08.000 INFO  [http-nio-8080-exec-4] c.e.demo.OrderService - 订单支付成功 orderId=5003
+2026-12-04 08:04:05.000 INFO  [http-nio-8080-exec-6] c.e.demo.OrderController - 创建订单 orderId=5004 amount=99
+2026-12-04 08:05:01.000 WARN  [http-nio-8080-exec-2] c.e.demo.UserService - 登录失败，密码错误 userId=1001
+2026-12-04 08:05:46.000 WARN  [http-nio-8080-exec-2] c.e.demo.UserService - 登录失败，密码错误 userId=1005
+2026-12-04 08:06:17.000 WARN  [http-nio-8080-exec-7] c.e.demo.OrderService - 库存不足 orderId=5001 skuId=101
+2026-12-04 08:07:11.000 ERROR [http-nio-8080-exec-4] c.e.demo.UserService - 用户不存在 userId=1003
+2026-12-04 08:07:58.000 INFO  [http-nio-8080-exec-8] c.e.demo.OrderController - 创建订单 orderId=5002 amount=199
+2026-12-04 08:08:49.000 WARN  [http-nio-8080-exec-4] c.e.demo.UserService - 登录失败，密码错误 userId=1005
+2026-12-04 08:09:25.000 ERROR [http-nio-8080-exec-6] c.e.demo.OrderService - 扣减库存失败 orderId=5003 原因=DataAccessException
+2026-12-04 08:10:17.000 ERROR [http-nio-8080-exec-3] c.e.demo.UserService - 用户不存在 userId=1004
+2026-12-04 08:11:05.000 INFO  [http-nio-8080-exec-7] c.e.demo.PayService - 支付回调成功 orderId=5003
+2026-12-04 08:11:56.000 WARN  [http-nio-8080-exec-1] c.e.demo.OrderService - 库存不足 orderId=5005 skuId=101
+2026-12-04 08:12:35.000 INFO  [http-nio-8080-exec-7] c.e.demo.OrderService - 订单支付成功 orderId=5004
+2026-12-04 08:13:38.000 ERROR [http-nio-8080-exec-2] c.e.demo.UserService - 用户不存在 userId=1005
+2026-12-04 08:14:23.000 WARN  [http-nio-8080-exec-3] c.e.demo.UserService - 登录失败，密码错误 userId=1003
+2026-12-04 08:15:07.000 INFO  [http-nio-8080-exec-2] c.e.demo.UserController - 查询用户成功 userId=1003
+2026-12-04 08:16:00.000 WARN  [http-nio-8080-exec-6] c.e.demo.UserService - 登录失败，密码错误 userId=1005
+2026-12-04 08:16:32.000 INFO  [http-nio-8080-exec-1] c.e.demo.PayService - 支付回调成功 orderId=5001
+2026-12-04 08:17:17.000 ERROR [http-nio-8080-exec-2] c.e.demo.OrderService - 扣减库存失败 orderId=5002 原因=DataAccessException
+2026-12-04 08:18:03.000 ERROR [http-nio-8080-exec-8] c.e.demo.UserService - 用户不存在 userId=1001
+2026-12-04 08:19:05.000 INFO  [http-nio-8080-exec-4] c.e.demo.OrderService - 订单支付成功 orderId=5005
+2026-12-04 08:19:44.000 ERROR [http-nio-8080-exec-4] c.e.demo.PayService - 调用支付网关超时 orderId=5004 耗时=30001ms
+2026-12-04 08:20:29.000 INFO  [http-nio-8080-exec-4] c.e.demo.OrderController - 创建订单 orderId=5001 amount=199
+2026-12-04 08:21:09.000 INFO  [http-nio-8080-exec-6] c.e.demo.OrderController - 创建订单 orderId=5002 amount=99
+2026-12-04 08:21:58.000 INFO  [http-nio-8080-exec-3] c.e.demo.PayService - 支付回调成功 orderId=5003
+2026-12-04 08:23:01.000 ERROR [http-nio-8080-exec-4] c.e.demo.OrderService - 订单状态异常 orderId=5002 当前状态=已取消
+2026-12-04 08:23:33.000 INFO  [http-nio-8080-exec-8] c.e.demo.OrderController - 创建订单 orderId=5003 amount=880
+2026-12-04 08:24:18.000 INFO  [http-nio-8080-exec-4] c.e.demo.OrderController - 创建订单 orderId=5004 amount=299
+2026-12-04 08:25:10.000 WARN  [http-nio-8080-exec-3] c.e.demo.OrderService - 库存不足 orderId=5004 skuId=102
+2026-12-04 08:25:59.000 ERROR [http-nio-8080-exec-2] c.e.demo.UserService - 用户不存在 userId=1002
+2026-12-04 08:26:39.000 INFO  [http-nio-8080-exec-7] c.e.demo.PayService - 支付回调成功 orderId=5001
+2026-12-04 08:27:40.000 ERROR [http-nio-8080-exec-7] c.e.demo.UserService - 用户不存在 userId=1002
+2026-12-04 08:28:12.000 ERROR [http-nio-8080-exec-8] c.e.demo.PayService - 调用支付网关超时 orderId=5004 耗时=30001ms
+2026-12-04 08:29:03.000 WARN  [http-nio-8080-exec-1] c.e.demo.OrderService - 库存不足 orderId=5002 skuId=103
+2026-12-04 08:29:56.000 INFO  [http-nio-8080-exec-3] c.e.demo.UserController - 查询用户成功 userId=1001
+2026-12-04 08:30:34.000 INFO  [http-nio-8080-exec-2] c.e.demo.PayService - 支付回调成功 orderId=5002
+2026-12-04 08:31:27.000 ERROR [http-nio-8080-exec-1] c.e.demo.PayService - 调用支付网关超时 orderId=5005 耗时=30001ms
+2026-12-04 08:32:26.000 INFO  [http-nio-8080-exec-4] c.e.demo.OrderController - 创建订单 orderId=5005 amount=299
+2026-12-04 08:33:04.000 WARN  [http-nio-8080-exec-5] c.e.demo.OrderService - 库存不足 orderId=5004 skuId=103
+2026-12-04 08:33:55.000 ERROR [http-nio-8080-exec-2] c.e.demo.OrderService - 扣减库存失败 orderId=5001 原因=DataAccessException
+2026-12-04 08:34:30.000 INFO  [http-nio-8080-exec-6] c.e.demo.PayService - 支付回调成功 orderId=5005
+2026-12-04 08:35:17.000 WARN  [http-nio-8080-exec-5] c.e.demo.OrderService - 库存不足 orderId=5003 skuId=102
+2026-12-04 08:36:21.000 INFO  [http-nio-8080-exec-2] c.e.demo.PayService - 支付回调成功 orderId=5005
+2026-12-04 08:36:53.000 WARN  [http-nio-8080-exec-5] c.e.demo.UserService - 登录失败，密码错误 userId=1001
+2026-12-04 08:37:55.000 WARN  [http-nio-8080-exec-8] c.e.demo.OrderService - 库存不足 orderId=5002 skuId=103
+2026-12-04 08:38:31.000 INFO  [http-nio-8080-exec-1] c.e.demo.UserController - 查询用户成功 userId=1001
+2026-12-04 08:39:20.000 INFO  [http-nio-8080-exec-7] c.e.demo.OrderService - 订单支付成功 orderId=5002
+2026-12-04 08:40:14.000 INFO  [http-nio-8080-exec-1] c.e.demo.UserController - 查询用户成功 userId=1001
+2026-12-04 08:40:55.000 ERROR [http-nio-8080-exec-1] c.e.demo.OrderService - 订单状态异常 orderId=5002 当前状态=已取消
+2026-12-04 08:41:40.000 ERROR [http-nio-8080-exec-4] c.e.demo.OrderService - 扣减库存失败 orderId=5003 原因=DataAccessException
+2026-12-04 08:42:21.000 ERROR [http-nio-8080-exec-3] c.e.demo.OrderService - 扣减库存失败 orderId=5004 原因=DataAccessException
+2026-12-04 08:43:10.000 ERROR [http-nio-8080-exec-4] c.e.demo.PayService - 调用支付网关超时 orderId=5002 耗时=30001ms
+2026-12-04 08:44:00.000 INFO  [http-nio-8080-exec-4] c.e.demo.OrderService - 订单支付成功 orderId=5004
+2026-12-04 08:44:45.000 ERROR [http-nio-8080-exec-1] c.e.demo.UserService - 用户不存在 userId=1003
+2026-12-04 08:45:32.000 ERROR [http-nio-8080-exec-6] c.e.demo.PayService - 调用支付网关超时 orderId=5003 耗时=30001ms
+2026-12-04 08:46:33.000 INFO  [http-nio-8080-exec-2] c.e.demo.PayService - 支付回调成功 orderId=5005
+2026-12-04 08:47:08.000 INFO  [http-nio-8080-exec-7] c.e.demo.OrderService - 订单支付成功 orderId=5003
+2026-12-04 08:47:58.000 ERROR [http-nio-8080-exec-4] c.e.demo.OrderService - 扣减库存失败 orderId=5005 原因=DataAccessException
+2026-12-04 08:48:42.000 INFO  [http-nio-8080-exec-7] c.e.demo.UserController - 查询用户成功 userId=1004
+2026-12-04 08:49:23.000 ERROR [http-nio-8080-exec-5] c.e.demo.OrderService - 扣减库存失败 orderId=5003 原因=DataAccessException
+2026-12-04 08:50:24.000 WARN  [http-nio-8080-exec-5] c.e.demo.UserService - 登录失败，密码错误 userId=1004
+2026-12-04 08:51:12.000 INFO  [http-nio-8080-exec-3] c.e.demo.OrderService - 订单支付成功 orderId=5004
+2026-12-04 08:52:01.000 ERROR [http-nio-8080-exec-5] c.e.demo.OrderService - 订单状态异常 orderId=5004 当前状态=已取消
+2026-12-04 08:52:35.000 ERROR [http-nio-8080-exec-8] c.e.demo.PayService - 调用支付网关超时 orderId=5005 耗时=30001ms
+2026-12-04 08:53:30.000 WARN  [http-nio-8080-exec-2] c.e.demo.OrderService - 库存不足 orderId=5004 skuId=103
+2026-12-04 08:54:12.000 INFO  [http-nio-8080-exec-5] c.e.demo.PayService - 支付回调成功 orderId=5003
+2026-12-04 08:54:57.000 WARN  [http-nio-8080-exec-8] c.e.demo.OrderService - 库存不足 orderId=5001 skuId=101
+2026-12-04 08:55:56.000 INFO  [http-nio-8080-exec-7] c.e.demo.OrderController - 创建订单 orderId=5004 amount=199
+2026-12-04 08:56:39.000 ERROR [http-nio-8080-exec-7] c.e.demo.PayService - 调用支付网关超时 orderId=5002 耗时=30001ms
+2026-12-04 08:57:18.000 INFO  [http-nio-8080-exec-4] c.e.demo.OrderService - 订单支付成功 orderId=5004
+2026-12-04 08:58:01.000 ERROR [http-nio-8080-exec-7] c.e.demo.UserService - 用户不存在 userId=1002
+2026-12-04 08:59:02.000 ERROR [http-nio-8080-exec-4] c.e.demo.UserService - 用户不存在 userId=1002
+2026-12-04 08:59:52.000 WARN  [http-nio-8080-exec-8] c.e.demo.UserService - 登录失败，密码错误 userId=1005
+2026-12-04 09:00:21.000 WARN  [http-nio-8080-exec-2] c.e.demo.UserService - 登录失败，密码错误 userId=1002
+2026-12-04 09:01:10.000 INFO  [http-nio-8080-exec-4] c.e.demo.OrderService - 订单支付成功 orderId=5004
+2026-12-04 09:01:55.000 ERROR [http-nio-8080-exec-1] c.e.demo.PayService - 调用支付网关超时 orderId=5003 耗时=30001ms
+2026-12-04 09:02:46.000 ERROR [http-nio-8080-exec-7] c.e.demo.PayService - 调用支付网关超时 orderId=5005 耗时=30001ms
+2026-12-04 09:03:42.000 INFO  [http-nio-8080-exec-4] c.e.demo.UserController - 查询用户成功 userId=1003
+2026-12-04 09:04:29.000 WARN  [http-nio-8080-exec-7] c.e.demo.OrderService - 库存不足 orderId=5004 skuId=101
+2026-12-04 09:05:11.000 ERROR [http-nio-8080-exec-1] c.e.demo.PayService - 调用支付网关超时 orderId=5004 耗时=30001ms
+2026-12-04 09:06:00.000 ERROR [http-nio-8080-exec-7] c.e.demo.OrderService - 订单状态异常 orderId=5001 当前状态=已取消
+2026-12-04 09:06:39.000 ERROR [http-nio-8080-exec-6] c.e.demo.UserService - 用户不存在 userId=1002
+2026-12-04 09:07:28.000 ERROR [http-nio-8080-exec-7] c.e.demo.UserService - 用户不存在 userId=1003
+2026-12-04 09:08:17.000 INFO  [http-nio-8080-exec-4] c.e.demo.OrderController - 创建订单 orderId=5001 amount=99
+2026-12-04 09:09:16.000 INFO  [http-nio-8080-exec-1] c.e.demo.OrderController - 创建订单 orderId=5001 amount=199
+2026-12-04 09:10:02.000 INFO  [http-nio-8080-exec-2] c.e.demo.OrderService - 订单支付成功 orderId=5002
+2026-12-04 09:10:48.000 WARN  [http-nio-8080-exec-2] c.e.demo.OrderService - 库存不足 orderId=5003 skuId=101
+2026-12-04 09:11:22.000 WARN  [http-nio-8080-exec-7] c.e.demo.UserService - 登录失败，密码错误 userId=1001
+2026-12-04 09:12:16.000 WARN  [http-nio-8080-exec-5] c.e.demo.OrderService - 库存不足 orderId=5005 skuId=101
+2026-12-04 09:13:10.000 INFO  [http-nio-8080-exec-7] c.e.demo.OrderController - 创建订单 orderId=5001 amount=299
+2026-12-04 09:13:49.000 INFO  [http-nio-8080-exec-8] c.e.demo.OrderController - 创建订单 orderId=5003 amount=99
+2026-12-04 09:14:28.000 ERROR [http-nio-8080-exec-3] c.e.demo.PayService - 调用支付网关超时 orderId=5004 耗时=30001ms
+2026-12-04 09:15:28.000 WARN  [http-nio-8080-exec-7] c.e.demo.UserService - 登录失败，密码错误 userId=1005
+2026-12-04 09:16:17.000 WARN  [http-nio-8080-exec-8] c.e.demo.UserService - 登录失败，密码错误 userId=1003
+2026-12-04 09:16:53.000 ERROR [http-nio-8080-exec-1] c.e.demo.UserService - 用户不存在 userId=1005
+2026-12-04 09:17:48.000 ERROR [http-nio-8080-exec-5] c.e.demo.OrderService - 扣减库存失败 orderId=5004 原因=DataAccessException
+2026-12-04 09:18:30.000 WARN  [http-nio-8080-exec-4] c.e.demo.UserService - 登录失败，密码错误 userId=1005
+2026-12-04 09:19:09.000 WARN  [http-nio-8080-exec-8] c.e.demo.OrderService - 库存不足 orderId=5004 skuId=103
+2026-12-04 09:20:14.000 ERROR [http-nio-8080-exec-4] c.e.demo.UserService - 用户不存在 userId=1004
+2026-12-04 09:20:53.000 WARN  [http-nio-8080-exec-6] c.e.demo.OrderService - 库存不足 orderId=5005 skuId=102
+2026-12-04 09:21:41.000 INFO  [http-nio-8080-exec-5] c.e.demo.PayService - 支付回调成功 orderId=5003
+2026-12-04 09:22:23.000 WARN  [http-nio-8080-exec-3] c.e.demo.OrderService - 库存不足 orderId=5002 skuId=101
+2026-12-04 09:23:08.000 WARN  [http-nio-8080-exec-4] c.e.demo.OrderService - 库存不足 orderId=5003 skuId=101
+2026-12-04 09:23:58.000 WARN  [http-nio-8080-exec-3] c.e.demo.OrderService - 库存不足 orderId=5002 skuId=101
+2026-12-04 09:24:44.000 INFO  [http-nio-8080-exec-3] c.e.demo.UserController - 查询用户成功 userId=1001
+2026-12-04 09:25:43.000 ERROR [http-nio-8080-exec-8] c.e.demo.UserService - 用户不存在 userId=1001
+2026-12-04 09:26:24.000 ERROR [http-nio-8080-exec-2] c.e.demo.OrderService - 扣减库存失败 orderId=5001 原因=DataAccessException
+2026-12-04 09:26:59.000 ERROR [http-nio-8080-exec-3] c.e.demo.PayService - 调用支付网关超时 orderId=5001 耗时=30001ms
+2026-12-04 09:28:02.000 WARN  [http-nio-8080-exec-7] c.e.demo.UserService - 登录失败，密码错误 userId=1001
+2026-12-04 09:28:50.000 ERROR [http-nio-8080-exec-8] c.e.demo.OrderService - 订单状态异常 orderId=5002 当前状态=已取消
+2026-12-04 09:29:27.000 ERROR [http-nio-8080-exec-2] c.e.demo.OrderService - 订单状态异常 orderId=5003 当前状态=已取消
+2026-12-04 09:30:11.000 WARN  [http-nio-8080-exec-3] c.e.demo.OrderService - 库存不足 orderId=5001 skuId=101
+2026-12-04 09:31:09.000 INFO  [http-nio-8080-exec-8] c.e.demo.OrderController - 创建订单 orderId=5001 amount=880
+2026-12-04 09:31:48.000 INFO  [http-nio-8080-exec-8] c.e.demo.UserController - 查询用户成功 userId=1002
+2026-12-04 09:32:28.000 WARN  [http-nio-8080-exec-2] c.e.demo.OrderService - 库存不足 orderId=5005 skuId=102
+2026-12-04 09:33:30.000 WARN  [http-nio-8080-exec-1] c.e.demo.OrderService - 库存不足 orderId=5003 skuId=101
+2026-12-04 09:34:05.000 WARN  [http-nio-8080-exec-2] c.e.demo.UserService - 登录失败，密码错误 userId=1005
+2026-12-04 09:35:01.000 WARN  [http-nio-8080-exec-2] c.e.demo.UserService - 登录失败，密码错误 userId=1004
+2026-12-04 09:35:53.000 INFO  [http-nio-8080-exec-2] c.e.demo.UserController - 查询用户成功 userId=1004
+2026-12-04 09:36:28.000 ERROR [http-nio-8080-exec-1] c.e.demo.OrderService - 订单状态异常 orderId=5001 当前状态=已取消
+2026-12-04 09:37:13.000 ERROR [http-nio-8080-exec-7] c.e.demo.UserService - 用户不存在 userId=1005
+2026-12-04 09:38:15.000 ERROR [http-nio-8080-exec-6] c.e.demo.UserService - 用户不存在 userId=1001
+2026-12-04 09:38:52.000 INFO  [http-nio-8080-exec-8] c.e.demo.OrderController - 创建订单 orderId=5003 amount=880
+2026-12-04 09:39:38.000 ERROR [http-nio-8080-exec-6] c.e.demo.PayService - 调用支付网关超时 orderId=5001 耗时=30001ms
+2026-12-04 09:40:24.000 ERROR [http-nio-8080-exec-8] c.e.demo.OrderService - 扣减库存失败 orderId=5004 原因=DataAccessException
+2026-12-04 09:41:16.000 INFO  [http-nio-8080-exec-8] c.e.demo.UserController - 查询用户成功 userId=1002
+2026-12-04 09:42:10.000 ERROR [http-nio-8080-exec-3] c.e.demo.UserService - 用户不存在 userId=1001
+2026-12-04 09:42:46.000 ERROR [http-nio-8080-exec-4] c.e.demo.UserService - 用户不存在 userId=1004
+2026-12-04 09:43:29.000 WARN  [http-nio-8080-exec-4] c.e.demo.UserService - 登录失败，密码错误 userId=1005
+2026-12-04 09:44:14.000 ERROR [http-nio-8080-exec-5] c.e.demo.UserService - 用户不存在 userId=1001
+2026-12-04 09:45:14.000 WARN  [http-nio-8080-exec-8] c.e.demo.UserService - 登录失败，密码错误 userId=1004
+2026-12-04 09:46:02.000 INFO  [http-nio-8080-exec-5] c.e.demo.OrderService - 订单支付成功 orderId=5002
+2026-12-04 09:46:45.000 ERROR [http-nio-8080-exec-5] c.e.demo.OrderService - 扣减库存失败 orderId=5003 原因=DataAccessException
+2026-12-04 09:47:37.000 ERROR [http-nio-8080-exec-8] c.e.demo.OrderService - 订单状态异常 orderId=5002 当前状态=已取消
+2026-12-04 09:48:17.000 ERROR [http-nio-8080-exec-6] c.e.demo.OrderService - 扣减库存失败 orderId=5005 原因=DataAccessException
+2026-12-04 09:48:59.000 WARN  [http-nio-8080-exec-1] c.e.demo.OrderService - 库存不足 orderId=5004 skuId=102
+2026-12-04 09:49:50.000 ERROR [http-nio-8080-exec-1] c.e.demo.UserService - 用户不存在 userId=1004
+2026-12-04 09:50:31.000 INFO  [http-nio-8080-exec-2] c.e.demo.PayService - 支付回调成功 orderId=5003
+2026-12-04 09:51:30.000 ERROR [http-nio-8080-exec-3] c.e.demo.UserService - 用户不存在 userId=1001
+2026-12-04 09:52:03.000 ERROR [http-nio-8080-exec-2] c.e.demo.UserService - 用户不存在 userId=1003
+2026-12-04 09:52:58.000 INFO  [http-nio-8080-exec-1] c.e.demo.PayService - 支付回调成功 orderId=5003
+2026-12-04 09:53:54.000 INFO  [http-nio-8080-exec-2] c.e.demo.OrderController - 创建订单 orderId=5003 amount=199
+2026-12-04 09:54:35.000 INFO  [http-nio-8080-exec-5] c.e.demo.OrderController - 创建订单 orderId=5004 amount=199
+2026-12-04 09:55:09.000 INFO  [http-nio-8080-exec-6] c.e.demo.UserController - 查询用户成功 userId=1003
+2026-12-04 09:56:09.000 INFO  [http-nio-8080-exec-3] c.e.demo.OrderService - 订单支付成功 orderId=5005
+2026-12-04 09:56:48.000 INFO  [http-nio-8080-exec-4] c.e.demo.OrderService - 订单支付成功 orderId=5005
+2026-12-04 09:57:45.000 ERROR [http-nio-8080-exec-5] c.e.demo.OrderService - 订单状态异常 orderId=5002 当前状态=已取消
+2026-12-04 09:58:31.000 WARN  [http-nio-8080-exec-3] c.e.demo.UserService - 登录失败，密码错误 userId=1001
+2026-12-04 09:59:06.000 ERROR [http-nio-8080-exec-7] c.e.demo.UserService - 用户不存在 userId=1003
+2026-12-04 09:59:59.000 ERROR [http-nio-8080-exec-2] c.e.demo.UserService - 用户不存在 userId=1003
+2026-12-04 10:00:45.000 ERROR [http-nio-8080-exec-5] c.e.demo.PayService - 调用支付网关超时 orderId=5003 耗时=30001ms
+2026-12-04 10:01:25.000 ERROR [http-nio-8080-exec-8] c.e.demo.PayService - 调用支付网关超时 orderId=5001 耗时=30001ms
+2026-12-04 10:02:21.000 WARN  [http-nio-8080-exec-4] c.e.demo.OrderService - 库存不足 orderId=5003 skuId=103
+2026-12-04 10:03:18.000 WARN  [http-nio-8080-exec-8] c.e.demo.UserService - 登录失败，密码错误 userId=1002
+2026-12-04 10:03:47.000 ERROR [http-nio-8080-exec-6] c.e.demo.OrderService - 订单状态异常 orderId=5002 当前状态=已取消
+2026-12-04 10:04:46.000 INFO  [http-nio-8080-exec-5] c.e.demo.OrderService - 订单支付成功 orderId=5002
+2026-12-04 10:05:25.000 WARN  [http-nio-8080-exec-8] c.e.demo.UserService - 登录失败，密码错误 userId=1004
+2026-12-04 10:06:09.000 INFO  [http-nio-8080-exec-7] c.e.demo.OrderService - 订单支付成功 orderId=5004
+2026-12-04 10:06:54.000 WARN  [http-nio-8080-exec-5] c.e.demo.UserService - 登录失败，密码错误 userId=1005
+2026-12-04 10:07:59.000 ERROR [http-nio-8080-exec-1] c.e.demo.PayService - 调用支付网关超时 orderId=5001 耗时=30001ms
+2026-12-04 10:08:47.000 INFO  [http-nio-8080-exec-2] c.e.demo.PayService - 支付回调成功 orderId=5005
+2026-12-04 10:09:35.000 ERROR [http-nio-8080-exec-1] c.e.demo.UserService - 用户不存在 userId=1003
+2026-12-04 10:10:03.000 WARN  [http-nio-8080-exec-3] c.e.demo.UserService - 登录失败，密码错误 userId=1004
+2026-12-04 10:11:01.000 ERROR [http-nio-8080-exec-3] c.e.demo.UserService - 用户不存在 userId=1003
+2026-12-04 10:11:49.000 INFO  [http-nio-8080-exec-1] c.e.demo.OrderController - 创建订单 orderId=5005 amount=880
+2026-12-04 10:12:34.000 WARN  [http-nio-8080-exec-2] c.e.demo.OrderService - 库存不足 orderId=5004 skuId=102
+2026-12-04 10:13:21.000 INFO  [http-nio-8080-exec-4] c.e.demo.PayService - 支付回调成功 orderId=5001
+2026-12-04 10:14:00.000 ERROR [http-nio-8080-exec-6] c.e.demo.UserService - 用户不存在 userId=1001
+2026-12-04 10:14:51.000 INFO  [http-nio-8080-exec-4] c.e.demo.OrderService - 订单支付成功 orderId=5002
+2026-12-04 10:15:49.000 WARN  [http-nio-8080-exec-1] c.e.demo.OrderService - 库存不足 orderId=5003 skuId=103
+2026-12-04 10:16:26.000 INFO  [http-nio-8080-exec-2] c.e.demo.OrderService - 订单支付成功 orderId=5005
+2026-12-04 10:17:05.000 INFO  [http-nio-8080-exec-6] c.e.demo.OrderService - 订单支付成功 orderId=5003
+2026-12-04 10:17:52.000 INFO  [http-nio-8080-exec-7] c.e.demo.OrderService - 订单支付成功 orderId=5001
+2026-12-04 10:18:55.000 INFO  [http-nio-8080-exec-2] c.e.demo.OrderController - 创建订单 orderId=5004 amount=880
+2026-12-04 10:19:40.000 INFO  [http-nio-8080-exec-5] c.e.demo.PayService - 支付回调成功 orderId=5005
+2026-12-04 10:20:27.000 INFO  [http-nio-8080-exec-2] c.e.demo.UserController - 查询用户成功 userId=1001
+2026-12-04 10:21:15.000 ERROR [http-nio-8080-exec-3] c.e.demo.UserService - 用户不存在 userId=1001
+2026-12-04 10:21:49.000 INFO  [http-nio-8080-exec-5] c.e.demo.OrderService - 订单支付成功 orderId=5005
+2026-12-04 10:22:48.000 INFO  [http-nio-8080-exec-2] c.e.demo.PayService - 支付回调成功 orderId=5004
+2026-12-04 10:23:41.000 INFO  [http-nio-8080-exec-7] c.e.demo.PayService - 支付回调成功 orderId=5004
+2026-12-04 10:24:18.000 ERROR [http-nio-8080-exec-7] c.e.demo.UserService - 用户不存在 userId=1004
+2026-12-04 10:25:05.000 WARN  [http-nio-8080-exec-2] c.e.demo.UserService - 登录失败，密码错误 userId=1003
+2026-12-04 10:25:44.000 INFO  [http-nio-8080-exec-1] c.e.demo.OrderController - 创建订单 orderId=5001 amount=299
+2026-12-04 10:26:47.000 INFO  [http-nio-8080-exec-6] c.e.demo.PayService - 支付回调成功 orderId=5003
+2026-12-04 10:27:29.000 INFO  [http-nio-8080-exec-2] c.e.demo.UserController - 查询用户成功 userId=1003
+2026-12-04 10:28:21.000 INFO  [http-nio-8080-exec-2] c.e.demo.PayService - 支付回调成功 orderId=5002
+2026-12-04 10:29:01.000 INFO  [http-nio-8080-exec-4] c.e.demo.PayService - 支付回调成功 orderId=5001
+2026-12-04 10:29:50.000 INFO  [http-nio-8080-exec-5] c.e.demo.PayService - 支付回调成功 orderId=5005
+2026-12-04 10:30:24.000 INFO  [http-nio-8080-exec-1] c.e.demo.OrderService - 订单支付成功 orderId=5003
+2026-12-04 10:31:16.000 INFO  [http-nio-8080-exec-1] c.e.demo.OrderService - 订单支付成功 orderId=5004
+2026-12-04 10:32:00.000 INFO  [http-nio-8080-exec-6] c.e.demo.PayService - 支付回调成功 orderId=5004
+2026-12-04 10:32:50.000 ERROR [http-nio-8080-exec-3] c.e.demo.OrderService - 扣减库存失败 orderId=5003 原因=DataAccessException
+2026-12-04 10:33:37.000 ERROR [http-nio-8080-exec-7] c.e.demo.OrderService - 订单状态异常 orderId=5001 当前状态=已取消
+2026-12-04 10:34:34.000 ERROR [http-nio-8080-exec-2] c.e.demo.OrderService - 订单状态异常 orderId=5004 当前状态=已取消
+2026-12-04 10:35:17.000 ERROR [http-nio-8080-exec-5] c.e.demo.PayService - 调用支付网关超时 orderId=5003 耗时=30001ms
+2026-12-04 10:35:54.000 WARN  [http-nio-8080-exec-4] c.e.demo.OrderService - 库存不足 orderId=5005 skuId=101
+2026-12-04 10:36:49.000 WARN  [http-nio-8080-exec-2] c.e.demo.OrderService - 库存不足 orderId=5003 skuId=102
+2026-12-04 10:37:27.000 ERROR [http-nio-8080-exec-4] c.e.demo.UserService - 用户不存在 userId=1004
+2026-12-04 10:38:30.000 INFO  [http-nio-8080-exec-1] c.e.demo.PayService - 支付回调成功 orderId=5001
+2026-12-04 10:39:14.000 INFO  [http-nio-8080-exec-7] c.e.demo.UserController - 查询用户成功 userId=1004
+2026-12-04 10:40:06.000 ERROR [http-nio-8080-exec-1] c.e.demo.PayService - 调用支付网关超时 orderId=5003 耗时=30001ms
+2026-12-04 10:40:45.000 INFO  [http-nio-8080-exec-7] c.e.demo.OrderService - 订单支付成功 orderId=5004
+2026-12-04 10:41:25.000 WARN  [http-nio-8080-exec-2] c.e.demo.OrderService - 库存不足 orderId=5005 skuId=103
+2026-12-04 10:42:21.000 WARN  [http-nio-8080-exec-2] c.e.demo.UserService - 登录失败，密码错误 userId=1003
+2026-12-04 10:43:12.000 INFO  [http-nio-8080-exec-6] c.e.demo.OrderController - 创建订单 orderId=5005 amount=199
+2026-12-04 10:44:03.000 INFO  [http-nio-8080-exec-4] c.e.demo.OrderService - 订单支付成功 orderId=5001
+2026-12-04 10:44:35.000 ERROR [http-nio-8080-exec-8] c.e.demo.OrderService - 订单状态异常 orderId=5001 当前状态=已取消
+2026-12-04 10:45:31.000 ERROR [http-nio-8080-exec-6] c.e.demo.OrderService - 订单状态异常 orderId=5004 当前状态=已取消
+2026-12-04 10:46:08.000 ERROR [http-nio-8080-exec-5] c.e.demo.UserService - 用户不存在 userId=1001
+2026-12-04 10:46:59.000 ERROR [http-nio-8080-exec-8] c.e.demo.OrderService - 订单状态异常 orderId=5003 当前状态=已取消
+2026-12-04 10:47:52.000 INFO  [http-nio-8080-exec-2] c.e.demo.UserController - 查询用户成功 userId=1001
+2026-12-04 10:48:44.000 ERROR [http-nio-8080-exec-1] c.e.demo.OrderService - 订单状态异常 orderId=5004 当前状态=已取消
+2026-12-04 10:49:26.000 ERROR [http-nio-8080-exec-3] c.e.demo.OrderService - 订单状态异常 orderId=5003 当前状态=已取消
+2026-12-04 10:50:00.000 ERROR [http-nio-8080-exec-3] c.e.demo.UserService - 用户不存在 userId=1001
+2026-12-04 10:50:47.000 WARN  [http-nio-8080-exec-6] c.e.demo.OrderService - 库存不足 orderId=5004 skuId=102
+2026-12-04 10:51:42.000 ERROR [http-nio-8080-exec-6] c.e.demo.PayService - 调用支付网关超时 orderId=5003 耗时=30001ms
+2026-12-04 10:52:22.000 ERROR [http-nio-8080-exec-5] c.e.demo.OrderService - 扣减库存失败 orderId=5005 原因=DataAccessException
+2026-12-04 10:53:26.000 INFO  [http-nio-8080-exec-5] c.e.demo.OrderService - 订单支付成功 orderId=5001
+2026-12-04 10:54:14.000 ERROR [http-nio-8080-exec-7] c.e.demo.PayService - 调用支付网关超时 orderId=5005 耗时=30001ms
+2026-12-04 10:55:01.000 ERROR [http-nio-8080-exec-7] c.e.demo.OrderService - 扣减库存失败 orderId=5005 原因=DataAccessException
+2026-12-04 10:55:44.000 ERROR [http-nio-8080-exec-4] c.e.demo.OrderService - 扣减库存失败 orderId=5003 原因=DataAccessException
+2026-12-04 10:56:25.000 ERROR [http-nio-8080-exec-2] c.e.demo.UserService - 用户不存在 userId=1002
+2026-12-04 10:57:11.000 INFO  [http-nio-8080-exec-6] c.e.demo.OrderController - 创建订单 orderId=5005 amount=99
+2026-12-04 10:58:08.000 INFO  [http-nio-8080-exec-3] c.e.demo.OrderService - 订单支付成功 orderId=5004
+2026-12-04 10:58:55.000 INFO  [http-nio-8080-exec-4] c.e.demo.OrderService - 订单支付成功 orderId=5001
+2026-12-04 10:59:37.000 ERROR [http-nio-8080-exec-4] c.e.demo.OrderService - 订单状态异常 orderId=5004 当前状态=已取消
+2026-12-04 11:00:19.000 ERROR [http-nio-8080-exec-5] c.e.demo.UserService - 用户不存在 userId=1002
+2026-12-04 11:01:09.000 INFO  [http-nio-8080-exec-3] c.e.demo.PayService - 支付回调成功 orderId=5004
+2026-12-04 11:01:52.000 INFO  [http-nio-8080-exec-2] c.e.demo.UserController - 查询用户成功 userId=1004
+2026-12-04 11:02:40.000 INFO  [http-nio-8080-exec-3] c.e.demo.OrderController - 创建订单 orderId=5003 amount=880
+2026-12-04 11:03:31.000 INFO  [http-nio-8080-exec-7] c.e.demo.OrderController - 创建订单 orderId=5004 amount=299
+2026-12-04 11:04:06.000 ERROR [http-nio-8080-exec-2] c.e.demo.PayService - 调用支付网关超时 orderId=5003 耗时=30001ms
+2026-12-04 11:05:03.000 WARN  [http-nio-8080-exec-6] c.e.demo.OrderService - 库存不足 orderId=5003 skuId=103
+2026-12-04 11:05:43.000 INFO  [http-nio-8080-exec-3] c.e.demo.OrderService - 订单支付成功 orderId=5003
+2026-12-04 11:06:41.000 ERROR [http-nio-8080-exec-5] c.e.demo.UserService - 用户不存在 userId=1005
+2026-12-04 11:07:19.000 INFO  [http-nio-8080-exec-5] c.e.demo.OrderService - 订单支付成功 orderId=5005
+2026-12-04 11:08:07.000 WARN  [http-nio-8080-exec-8] c.e.demo.UserService - 登录失败，密码错误 userId=1001
+2026-12-04 11:08:49.000 INFO  [http-nio-8080-exec-4] c.e.demo.OrderController - 创建订单 orderId=5005 amount=99
+2026-12-04 11:09:38.000 WARN  [http-nio-8080-exec-7] c.e.demo.UserService - 登录失败，密码错误 userId=1004
+2026-12-04 11:10:26.000 INFO  [http-nio-8080-exec-1] c.e.demo.OrderController - 创建订单 orderId=5003 amount=99
+2026-12-04 11:11:20.000 ERROR [http-nio-8080-exec-1] c.e.demo.UserService - 用户不存在 userId=1001
+2026-12-04 11:12:06.000 INFO  [http-nio-8080-exec-6] c.e.demo.OrderController - 创建订单 orderId=5002 amount=99
+2026-12-04 11:12:46.000 INFO  [http-nio-8080-exec-3] c.e.demo.UserController - 查询用户成功 userId=1003
+2026-12-04 11:13:43.000 ERROR [http-nio-8080-exec-8] c.e.demo.UserService - 用户不存在 userId=1002
+2026-12-04 11:14:17.000 WARN  [http-nio-8080-exec-6] c.e.demo.UserService - 登录失败，密码错误 userId=1002
+2026-12-04 11:15:12.000 INFO  [http-nio-8080-exec-1] c.e.demo.PayService - 支付回调成功 orderId=5005
+2026-12-04 11:16:10.000 WARN  [http-nio-8080-exec-6] c.e.demo.OrderService - 库存不足 orderId=5003 skuId=103
+2026-12-04 11:16:45.000 INFO  [http-nio-8080-exec-8] c.e.demo.OrderController - 创建订单 orderId=5004 amount=880
+2026-12-04 11:17:36.000 ERROR [http-nio-8080-exec-5] c.e.demo.OrderService - 扣减库存失败 orderId=5004 原因=DataAccessException
+2026-12-04 11:18:13.000 ERROR [http-nio-8080-exec-5] c.e.demo.PayService - 调用支付网关超时 orderId=5004 耗时=30001ms
+2026-12-04 11:19:08.000 INFO  [http-nio-8080-exec-8] c.e.demo.OrderController - 创建订单 orderId=5003 amount=299
+2026-12-04 11:20:04.000 ERROR [http-nio-8080-exec-1] c.e.demo.PayService - 调用支付网关超时 orderId=5004 耗时=30001ms
+2026-12-04 11:20:43.000 ERROR [http-nio-8080-exec-7] c.e.demo.OrderService - 订单状态异常 orderId=5003 当前状态=已取消
+2026-12-04 11:21:30.000 INFO  [http-nio-8080-exec-8] c.e.demo.PayService - 支付回调成功 orderId=5001
+2026-12-04 11:22:07.000 INFO  [http-nio-8080-exec-7] c.e.demo.OrderService - 订单支付成功 orderId=5002
+2026-12-04 11:23:11.000 INFO  [http-nio-8080-exec-6] c.e.demo.UserController - 查询用户成功 userId=1005
+2026-12-04 11:23:54.000 INFO  [http-nio-8080-exec-6] c.e.demo.OrderController - 创建订单 orderId=5002 amount=299
+2026-12-04 11:24:47.000 WARN  [http-nio-8080-exec-3] c.e.demo.UserService - 登录失败，密码错误 userId=1002
+2026-12-04 11:25:29.000 INFO  [http-nio-8080-exec-5] c.e.demo.PayService - 支付回调成功 orderId=5005
+2026-12-04 11:26:15.000 WARN  [http-nio-8080-exec-2] c.e.demo.OrderService - 库存不足 orderId=5003 skuId=101
+2026-12-04 11:26:52.000 INFO  [http-nio-8080-exec-6] c.e.demo.OrderController - 创建订单 orderId=5002 amount=880
+2026-12-04 11:27:46.000 INFO  [http-nio-8080-exec-3] c.e.demo.OrderController - 创建订单 orderId=5005 amount=299
+2026-12-04 11:28:42.000 INFO  [http-nio-8080-exec-4] c.e.demo.OrderService - 订单支付成功 orderId=5005
+2026-12-04 11:29:13.000 WARN  [http-nio-8080-exec-6] c.e.demo.OrderService - 库存不足 orderId=5001 skuId=103
+2026-12-04 11:30:10.000 INFO  [http-nio-8080-exec-5] c.e.demo.PayService - 支付回调成功 orderId=5005
+2026-12-04 11:30:55.000 ERROR [http-nio-8080-exec-2] c.e.demo.UserService - 用户不存在 userId=1005
+2026-12-04 11:31:34.000 ERROR [http-nio-8080-exec-6] c.e.demo.OrderService - 扣减库存失败 orderId=5004 原因=DataAccessException
+2026-12-04 11:32:21.000 INFO  [http-nio-8080-exec-1] c.e.demo.PayService - 支付回调成功 orderId=5002
+2026-12-04 11:33:07.000 INFO  [http-nio-8080-exec-6] c.e.demo.PayService - 支付回调成功 orderId=5003
+2026-12-04 11:33:58.000 ERROR [http-nio-8080-exec-4] c.e.demo.OrderService - 扣减库存失败 orderId=5003 原因=DataAccessException
+2026-12-04 11:34:58.000 INFO  [http-nio-8080-exec-2] c.e.demo.PayService - 支付回调成功 orderId=5002
+2026-12-04 11:35:41.000 INFO  [http-nio-8080-exec-6] c.e.demo.OrderService - 订单支付成功 orderId=5005
+2026-12-04 11:36:30.000 INFO  [http-nio-8080-exec-5] c.e.demo.UserController - 查询用户成功 userId=1001
+2026-12-04 11:37:19.000 WARN  [http-nio-8080-exec-5] c.e.demo.OrderService - 库存不足 orderId=5004 skuId=102
+2026-12-04 11:38:06.000 WARN  [http-nio-8080-exec-8] c.e.demo.UserService - 登录失败，密码错误 userId=1004
+2026-12-04 11:38:35.000 INFO  [http-nio-8080-exec-8] c.e.demo.UserController - 查询用户成功 userId=1002
+2026-12-04 11:39:26.000 ERROR [http-nio-8080-exec-6] c.e.demo.OrderService - 扣减库存失败 orderId=5002 原因=DataAccessException
+2026-12-04 11:40:18.000 ERROR [http-nio-8080-exec-4] c.e.demo.PayService - 调用支付网关超时 orderId=5003 耗时=30001ms
+2026-12-04 11:41:08.000 INFO  [http-nio-8080-exec-2] c.e.demo.OrderController - 创建订单 orderId=5004 amount=199
+2026-12-04 11:41:42.000 WARN  [http-nio-8080-exec-3] c.e.demo.UserService - 登录失败，密码错误 userId=1004
+2026-12-04 11:42:38.000 ERROR [http-nio-8080-exec-8] c.e.demo.OrderService - 订单状态异常 orderId=5002 当前状态=已取消
+2026-12-04 11:43:30.000 WARN  [http-nio-8080-exec-8] c.e.demo.UserService - 登录失败，密码错误 userId=1004
+2026-12-04 11:44:09.000 WARN  [http-nio-8080-exec-5] c.e.demo.OrderService - 库存不足 orderId=5003 skuId=101
+2026-12-04 11:45:04.000 ERROR [http-nio-8080-exec-7] c.e.demo.OrderService - 订单状态异常 orderId=5003 当前状态=已取消
+2026-12-04 11:45:40.000 WARN  [http-nio-8080-exec-7] c.e.demo.UserService - 登录失败，密码错误 userId=1003
+2026-12-04 11:46:24.000 ERROR [http-nio-8080-exec-5] c.e.demo.OrderService - 订单状态异常 orderId=5002 当前状态=已取消
+2026-12-04 11:47:12.000 ERROR [http-nio-8080-exec-2] c.e.demo.PayService - 调用支付网关超时 orderId=5004 耗时=30001ms
+2026-12-04 11:48:01.000 INFO  [http-nio-8080-exec-6] c.e.demo.OrderController - 创建订单 orderId=5003 amount=299
+2026-12-04 11:48:48.000 WARN  [http-nio-8080-exec-1] c.e.demo.OrderService - 库存不足 orderId=5005 skuId=103
+2026-12-04 11:49:32.000 INFO  [http-nio-8080-exec-8] c.e.demo.UserController - 查询用户成功 userId=1002
+2026-12-04 11:50:22.000 ERROR [http-nio-8080-exec-6] c.e.demo.OrderService - 订单状态异常 orderId=5002 当前状态=已取消
+2026-12-04 11:51:10.000 ERROR [http-nio-8080-exec-8] c.e.demo.PayService - 调用支付网关超时 orderId=5003 耗时=30001ms
+2026-12-04 11:52:10.000 WARN  [http-nio-8080-exec-2] c.e.demo.UserService - 登录失败，密码错误 userId=1004
+2026-12-04 11:52:52.000 ERROR [http-nio-8080-exec-4] c.e.demo.OrderService - 订单状态异常 orderId=5001 当前状态=已取消
+2026-12-04 11:53:27.000 ERROR [http-nio-8080-exec-4] c.e.demo.OrderService - 订单状态异常 orderId=5002 当前状态=已取消
+2026-12-04 11:54:14.000 ERROR [http-nio-8080-exec-6] c.e.demo.OrderService - 订单状态异常 orderId=5002 当前状态=已取消

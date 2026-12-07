@@ -25,17 +25,19 @@
 测试学习/
 ├── api/                    # 接口封装层（一个接口一个函数）
 │   └── pet_api.py
+├── config/                 # 环境配置（dev / test）
+│   ├── dev.yaml
+│   ├── test.yaml
+│   └── settings.py         # 配置加载器
 ├── data/                   # 测试数据（YAML，加用例不用改代码）
 │   └── password_cases.yaml
 ├── src/                    # 被测代码
 │   ├── username_rule.py
 │   └── password_rule.py
 ├── tests/                  # 测试用例
-│   ├── test_password.py
-│   ├── test_pet_api.py
-│   ├── test_pet_my.py
-│   ├── test_username_boundary.py
-│   └── test_first.py
+│   └── ...
+├── .github/workflows/      # CI：每次推送自动跑测试
+│   └── tests.yml
 ├── conftest.py             # 共享 fixture
 ├── pytest.ini              # pytest 配置
 └── requirements.txt
@@ -92,6 +94,15 @@ allure serve allure-results
 
 当前结果：**33 passed, 2 xfailed**
 
+### 切换测试环境
+
+默认使用 `config/dev.yaml`。切换到 test 环境：
+
+```powershell
+$env:TEST_ENV="test"
+pytest -q
+
+```
 ## 已知问题
 
 | 用例 | 缺陷 | 处理 |

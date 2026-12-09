@@ -1,4 +1,4 @@
-# ===== Python =====
+﻿# ===== Python =====
 __pycache__/
 *.py[cod]
 *.egg-info/
@@ -13,7 +13,8 @@ allure-results/
 allure-report/
 
 # ===== 第三方工具（100MB+，绝对不传）=====
-tools/
+tools/*
+!tools/*.jmx
 
 # ===== 编辑器 =====
 .idea/
@@ -31,3 +32,6 @@ Thumbs.db
 # ===== 个人文件（不公开）=====
 简历/
 _*.py
+
+
+

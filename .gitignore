@@ -35,3 +35,7 @@ _*.py
 
 
 
+
+# JMeter 运行时日志
+jmeter.log
+*.jtl

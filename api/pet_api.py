@@ -16,14 +16,14 @@ from config.settings import BASE_URL, TIMEOUT
 
 def get_pet(pet_id):
     """查询宠物。入参 pet_id，返回响应对象。"""
-    return requests.get(f"{BASE_URL}/pet/{pet_id}", timeout=10)
+    return requests.get(f"{BASE_URL}/pet/{pet_id}", timeout=TIMEOUT)
 
 
 def create_pet(pet):
     """创建宠物。入参是一个字典，返回响应对象。"""
-    return requests.post(f"{BASE_URL}/pet", json=pet, timeout=10)
+    return requests.post(f"{BASE_URL}/pet", json=pet, timeout=TIMEOUT)
 
 
 def delete_pet(pet_id):
     """删除宠物。"""
-    return requests.delete(f"{BASE_URL}/pet/{pet_id}", timeout=10)
+    return requests.delete(f"{BASE_URL}/pet/{pet_id}", timeout=TIMEOUT)

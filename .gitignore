@@ -39,3 +39,18 @@ _*.py
 # JMeter 运行时日志
 jmeter.log
 *.jtl
+
+# ===== 个人学习笔记（不公开）=====
+八股本.md
+八股本.html
+面试八股清单.md
+项目面试问答.md
+简历逐条拆解.md
+学习任务-Apifox掌握清单.md
+五天复习卡.md
+错题本.md
+测试命名速查表.*
+生成手机版.bat
+build_baguwen.py
+build_xlsx.py
+登录模块测试用例-2024.04.05.xlsx
